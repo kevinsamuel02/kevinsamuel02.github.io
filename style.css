@@ -846,3 +846,5 @@ footer {
 
     .back-to-top { right: 16px; bottom: 16px; }
 }
+
+.project-shot { width: 100%; height: 170px; object-fit: cover; object-position: top; border-radius: 8px; margin-bottom: 14px; display: block; }
