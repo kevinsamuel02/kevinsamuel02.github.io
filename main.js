@@ -113,11 +113,13 @@ const datosAcademicos = {
         { nombre: "Probabilidad y Estadística", nota: 9, estado: "Promocionada" },
         { nombre: "Algoritmos y Estructuras de Datos", nota: 10, estado: "Final" },
         { nombre: "Sintaxis y Semántica de los Lenguajes", nota: 9, estado: "Promocionada" },
-        { nombre: "Ingles Técnico I", nota: 8, estado: "Final" },
-        { nombre: "Paradigmas de Programacion", nota: 8, estado: "Promocionada" },
+        { nombre: "Inglés Técnico I", nota: 8, estado: "Final" },
+        { nombre: "Paradigmas de Programación", nota: 8, estado: "Promocionada" },
         { nombre: "Sistemas Operativos", nota: 9, estado: "Promocionada" },
         { nombre: "Economía", nota: 9, estado: "Promocionada" },
         { nombre: "Análisis Numérico", nota: 9, estado: "Promocionada" },
+        { nombre: "Desarrollo de Software", nota: 9, estado: "Promocionada" },
+        { nombre: "Administración Estratégica del Capital Humano", nota: 10, estado: "Promocionada" },
         // Ejemplo de materia cursada pero sin final:
         // { nombre: "Análisis Matemático II", nota: null, estado: "Cursada" },
     ]
